@@ -5,12 +5,11 @@ export const CONFIG = {
   firmName: "Inspired Vision Accounting",
 
   // Supabase: Project Settings > API
-  supabaseUrl: "",       // e.g. "https://abcd1234.supabase.co"
-  supabaseAnonKey: "",   // the "anon public" key
+  supabaseUrl: "https://qzxlhvgfbzuzyaockqng.supabase.co",
+  supabaseAnonKey: "sb_publishable_8ZxWzN-3I2TSBLBcpSYb3A_GoqvK0F7",
 
-  // Your Google Workspace domain, e.g. "inspiredvisionaccounting.com".
-  // Pre-selects firm accounts on the Google sign-in screen.
-  workspaceDomain: "",
+  // Firm Google Workspace domain. Pre-selects firm accounts on the Google sign-in screen.
+  workspaceDomain: "inspiredvision.tax",
 
   // Loom: developer portal > your app > Public App ID. Leave empty to hide Loom.
   loomPublicAppId: "",
